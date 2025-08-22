@@ -1,0 +1,5 @@
+crewai-tools
+crewai
+tweepy
+cohere
+langtrace-python-sdk

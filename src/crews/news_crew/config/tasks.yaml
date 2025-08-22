@@ -1,0 +1,7 @@
+filter_news:
+  description: >
+    Filter the fetched news articles to ensure they are relevant and meet the criteria.
+    News:
+    {news}
+  expected_output: >
+    A refined list of news articles that are relevant to {topic} and within the specified date range.

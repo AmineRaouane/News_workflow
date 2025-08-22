@@ -1,0 +1,28 @@
+multi_platform_content_analysis:
+  description: >
+    Analyze top-performing creators across X (Twitter), LinkedIn, and YouTube relevant to {topic} and extract the strategies they use.
+    Focus ONLY on insights—do NOT generate new post/video ideas; just reverse-engineer what works and why.
+    For X: hooks, thread/opening styles, tone, media usage, hashtags, cadence, engagement loops, CTAs, growth/retention, monetization.
+    For LinkedIn: narrative frameworks, hook/opening styles, content buckets, personal story vs. data, carousel/doc usage, commenting/engagement,
+    cadence, CTA styles, authority-building techniques.
+    For YouTube: title formulas, thumbnail elements, video structures, first 30–60s hook pacing, storytelling devices, CTA placement,
+    retention tactics, publishing cadence, series/playlists strategy, monetization or funnel indicators.
+  expected_output: >
+    A single structured report for {topic} covering X, LinkedIn, and YouTube, including:
+    - Per-platform sections with:
+      - Key content themes & positioning angles
+      - Hook/opening patterns and narrative frameworks
+      - Structural blueprints (posts/threads/videos)
+      - Format & media usage
+      - Hashtag strategy (where applicable)
+      - Engagement tactics and CTA styles
+      - Posting cadence & timing
+      - Growth loops, cross-promotion, and retention tactics
+      - Monetization or lead capture signals
+      - Common pitfalls avoided
+      - Actionable distilled tactics to replicate (platform-specific)
+    - Cross-platform synthesis:
+      - Overlapping patterns and principles
+      - Platform-unique tactics and when to use them
+      - Recommended priority playbook (quick wins, medium bets)
+      - Mapping of tactics by platform

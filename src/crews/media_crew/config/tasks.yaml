@@ -1,0 +1,8 @@
+create_post:
+  description: >
+    Create a social media post related to:
+    title: {title}
+    description: {description}
+    url: {url}
+  expected_output: >
+    A post summarizing the key points of the news articles related to {title}.
