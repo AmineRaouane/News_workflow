@@ -77,7 +77,3 @@ During the run, you’ll receive a Telegram message listing candidate articles. 
 - Empty or poor results: check `GNEWS_API_KEY` and internet access.
 - LLM errors: ensure a server is listening on `http://127.0.0.1:1234/v1` or adjust `src/crews/__init__.py`.
 - Cohere errors: verify `COHERE_API_KEY`.
-
-## License
-
-Proprietary or personal project. Add a license if you plan to distribute.
